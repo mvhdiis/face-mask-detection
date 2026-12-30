@@ -10,6 +10,8 @@ models:
   - mobilenetv3_large_100
 seeds:
   - 42
+  - 43
+  - 44
 
 image_size: 128
 batch_size: 64
