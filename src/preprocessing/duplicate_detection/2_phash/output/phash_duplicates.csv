@@ -1,0 +1,340 @@
+image_1,image_2,dataset_1,dataset_2,phash_distance,is_similar
+data/raw/dataset_1_andrewmvd/images/maksssksksss156.png,data/raw/dataset_1_andrewmvd/images/maksssksksss545.png,dataset_1,dataset_1,0,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss451.png,data/raw/dataset_1_andrewmvd/images/maksssksksss61.png,dataset_1,dataset_1,0,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss514.png,data/raw/dataset_1_andrewmvd/images/maksssksksss680.png,dataset_1,dataset_1,0,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss665.png,data/raw/dataset_1_andrewmvd/images/maksssksksss704.png,dataset_1,dataset_1,0,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss662.png,data/raw/dataset_1_andrewmvd/images/maksssksksss839.png,dataset_1,dataset_1,0,1
+data/raw/dataset_2_covid_face_mask/images/video_27_02_2022_1 (1414).jpg,data/raw/dataset_2_covid_face_mask/images/video_27_02_2022_1 (1415).jpg,dataset_2,dataset_2,0,1
+data/raw/dataset_3_mafa/images/test_00000288.jpg,data/raw/dataset_3_mafa/images/test_00000290.jpg,dataset_3,dataset_3,0,0
+data/raw/dataset_3_mafa/images/train_00001673.jpg,data/raw/dataset_3_mafa/images/train_00001723.jpg,dataset_3,dataset_3,0,1
+data/raw/dataset_3_mafa/images/train_00001212.jpg,data/raw/dataset_3_mafa/images/train_00001969.jpg,dataset_3,dataset_3,0,1
+data/raw/dataset_3_mafa/images/train_00001674.jpg,data/raw/dataset_3_mafa/images/train_00002092.jpg,dataset_3,dataset_3,0,1
+data/raw/dataset_3_mafa/images/train_00001498.jpg,data/raw/dataset_3_mafa/images/train_00002359.jpg,dataset_3,dataset_3,0,1
+data/raw/dataset_3_mafa/images/train_00002699.jpg,data/raw/dataset_3_mafa/images/train_00002862.jpg,dataset_3,dataset_3,0,1
+data/raw/dataset_3_mafa/images/test_00004808.jpg,data/raw/dataset_3_mafa/images/train_00005818.jpg,dataset_3,dataset_3,0,1
+data/raw/dataset_3_mafa/images/train_00000068.jpg,data/raw/dataset_3_mafa/images/train_00010162.jpg,dataset_3,dataset_3,0,1
+data/raw/dataset_3_mafa/images/train_00006122.jpg,data/raw/dataset_3_mafa/images/train_00012999.jpg,dataset_3,dataset_3,0,1
+data/raw/dataset_3_mafa/images/test_00000690.jpg,data/raw/dataset_3_mafa/images/train_00015285.jpg,dataset_3,dataset_3,0,1
+data/raw/dataset_3_mafa/images/test_00000003.jpg,data/raw/dataset_3_mafa/images/train_00019928.jpg,dataset_3,dataset_3,0,1
+data/raw/dataset_3_mafa/images/test_00000096.jpg,data/raw/dataset_4_medical_mask/images/0188.jpg,dataset_3,dataset_4,0,1
+data/raw/dataset_3_mafa/images/train_00010141.jpg,data/raw/dataset_4_medical_mask/images/0891.jpg,dataset_3,dataset_4,0,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss430.png,data/raw/dataset_4_medical_mask/images/0949.jpg,dataset_1,dataset_4,0,1
+data/raw/dataset_3_mafa/images/train_00014373.jpg,data/raw/dataset_4_medical_mask/images/1041.jpg,dataset_3,dataset_4,0,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss682.png,data/raw/dataset_4_medical_mask/images/1189.jpg,dataset_1,dataset_4,0,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss64.png,data/raw/dataset_4_medical_mask/images/1329.jpg,dataset_1,dataset_4,0,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss752.png,data/raw/dataset_4_medical_mask/images/1467.jpg,dataset_1,dataset_4,0,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss325.png,data/raw/dataset_4_medical_mask/images/1753.jpg,dataset_1,dataset_4,0,1
+data/raw/dataset_3_mafa/images/train_00009922.jpg,data/raw/dataset_4_medical_mask/images/1902.jpg,dataset_3,dataset_4,0,1
+data/raw/dataset_3_mafa/images/train_00009678.jpg,data/raw/dataset_4_medical_mask/images/2012.jpg,dataset_3,dataset_4,0,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss458.png,data/raw/dataset_4_medical_mask/images/2048.jpg,dataset_1,dataset_4,0,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss232.png,data/raw/dataset_4_medical_mask/images/2052.jpg,dataset_1,dataset_4,0,1
+data/raw/dataset_3_mafa/images/train_00014996.jpg,data/raw/dataset_4_medical_mask/images/2083.jpg,dataset_3,dataset_4,0,1
+data/raw/dataset_3_mafa/images/train_00000844.jpg,data/raw/dataset_4_medical_mask/images/5064.jpg,dataset_3,dataset_4,0,1
+data/raw/dataset_3_mafa/images/train_00018323.jpg,data/raw/dataset_4_medical_mask/images/5098.jpeg,dataset_3,dataset_4,0,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss435.png,data/raw/dataset_1_andrewmvd/images/maksssksksss554.png,dataset_1,dataset_1,2,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss354.png,data/raw/dataset_1_andrewmvd/images/maksssksksss74.png,dataset_1,dataset_1,2,1
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_1 (192).jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_1 (193).jpg,dataset_2,dataset_2,2,1
+data/raw/dataset_2_covid_face_mask/images/video_14_02_2022_100092.jpg,data/raw/dataset_2_covid_face_mask/images/video_14_02_2022_100093.jpg,dataset_2,dataset_2,2,1
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100057.jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100058.jpg,dataset_2,dataset_2,2,1
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100222.jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100223.jpg,dataset_2,dataset_2,2,1
+data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_3 (2).jpg,data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_3 (3).jpg,dataset_2,dataset_2,2,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (799).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (800).jpg,dataset_2,dataset_2,2,1
+data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_1 (63).jpg,data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_1 (64).jpg,dataset_2,dataset_2,2,1
+data/raw/dataset_3_mafa/images/test_00000295.jpg,data/raw/dataset_3_mafa/images/test_00000296.jpg,dataset_3,dataset_3,2,0
+data/raw/dataset_3_mafa/images/test_00000303.jpg,data/raw/dataset_3_mafa/images/test_00000305.jpg,dataset_3,dataset_3,2,0
+data/raw/dataset_3_mafa/images/test_00000410.jpg,data/raw/dataset_3_mafa/images/test_00002047.jpg,dataset_3,dataset_3,2,1
+data/raw/dataset_3_mafa/images/test_00000526.jpg,data/raw/dataset_3_mafa/images/test_00002729.jpg,dataset_3,dataset_3,2,1
+data/raw/dataset_3_mafa/images/train_00000491.jpg,data/raw/dataset_3_mafa/images/train_00000492.jpg,dataset_3,dataset_3,2,0
+data/raw/dataset_3_mafa/images/train_00001498.jpg,data/raw/dataset_3_mafa/images/train_00001550.jpg,dataset_3,dataset_3,2,1
+data/raw/dataset_3_mafa/images/test_00000581.jpg,data/raw/dataset_3_mafa/images/train_00001589.jpg,dataset_3,dataset_3,2,1
+data/raw/dataset_3_mafa/images/test_00003935.jpg,data/raw/dataset_3_mafa/images/train_00001603.jpg,dataset_3,dataset_3,2,1
+data/raw/dataset_3_mafa/images/train_00001550.jpg,data/raw/dataset_3_mafa/images/train_00002359.jpg,dataset_3,dataset_3,2,1
+data/raw/dataset_3_mafa/images/test_00003162.jpg,data/raw/dataset_3_mafa/images/train_00009758.jpg,dataset_3,dataset_3,2,1
+data/raw/dataset_3_mafa/images/test_00000594.jpg,data/raw/dataset_3_mafa/images/train_00013126.jpg,dataset_3,dataset_3,2,1
+data/raw/dataset_3_mafa/images/train_00014999.jpg,data/raw/dataset_3_mafa/images/train_00015051.jpg,dataset_3,dataset_3,2,0
+data/raw/dataset_3_mafa/images/test_00000086.jpg,data/raw/dataset_3_mafa/images/train_00017889.jpg,dataset_3,dataset_3,2,1
+data/raw/dataset_3_mafa/images/test_00001769.jpg,data/raw/dataset_3_mafa/images/train_00019114.jpg,dataset_3,dataset_3,2,1
+data/raw/dataset_3_mafa/images/test_00004820.jpg,data/raw/dataset_3_mafa/images/train_00021734.jpg,dataset_3,dataset_3,2,1
+data/raw/dataset_3_mafa/images/train_00020045.jpg,data/raw/dataset_3_mafa/images/train_00023044.jpg,dataset_3,dataset_3,2,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss597.png,data/raw/dataset_4_medical_mask/images/0122.jpeg,dataset_1,dataset_4,2,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss31.png,data/raw/dataset_4_medical_mask/images/0366.jpg,dataset_1,dataset_4,2,1
+data/raw/dataset_3_mafa/images/train_00008938.jpg,data/raw/dataset_4_medical_mask/images/0592.jpg,dataset_3,dataset_4,2,1
+data/raw/dataset_3_mafa/images/train_00020741.jpg,data/raw/dataset_4_medical_mask/images/1247.jpg,dataset_3,dataset_4,2,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss777.png,data/raw/dataset_4_medical_mask/images/1310.jpg,dataset_1,dataset_4,2,1
+data/raw/dataset_3_mafa/images/train_00008424.jpg,data/raw/dataset_4_medical_mask/images/1915.png,dataset_3,dataset_4,2,1
+data/raw/dataset_3_mafa/images/train_00019974.jpg,data/raw/dataset_4_medical_mask/images/2028.jpg,dataset_3,dataset_4,2,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss519.png,data/raw/dataset_4_medical_mask/images/2055.jpg,dataset_1,dataset_4,2,1
+data/raw/dataset_4_medical_mask/images/4624.png,data/raw/dataset_4_medical_mask/images/4835.png,dataset_4,dataset_4,2,0
+data/raw/dataset_1_andrewmvd/images/maksssksksss768.png,data/raw/dataset_4_medical_mask/images/5097.jpg,dataset_1,dataset_4,2,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss291.png,data/raw/dataset_1_andrewmvd/images/maksssksksss405.png,dataset_1,dataset_1,4,0
+data/raw/dataset_1_andrewmvd/images/maksssksksss293.png,data/raw/dataset_1_andrewmvd/images/maksssksksss466.png,dataset_1,dataset_1,4,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss287.png,data/raw/dataset_1_andrewmvd/images/maksssksksss478.png,dataset_1,dataset_1,4,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss369.png,data/raw/dataset_1_andrewmvd/images/maksssksksss491.png,dataset_1,dataset_1,4,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss327.png,data/raw/dataset_1_andrewmvd/images/maksssksksss699.png,dataset_1,dataset_1,4,1
+data/raw/dataset_2_covid_face_mask/images/video_05_02_2022_1 (10).jpg,data/raw/dataset_2_covid_face_mask/images/video_05_02_2022_1 (11).jpg,dataset_2,dataset_2,4,0
+data/raw/dataset_2_covid_face_mask/images/video_07_02_2022_1 (30).jpg,data/raw/dataset_2_covid_face_mask/images/video_07_02_2022_1 (31).jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_07_02_2022_1 (35).jpg,data/raw/dataset_2_covid_face_mask/images/video_07_02_2022_1 (36).jpg,dataset_2,dataset_2,4,0
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_300326.jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_300327.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_300326.jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_300328.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_300327.jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_300328.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_300630.jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_300631.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_400564.jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_400565.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_400691.jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_400692.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_500069.jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_500070.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_14_02_2022_200076.jpg,data/raw/dataset_2_covid_face_mask/images/video_14_02_2022_200077.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_16_02_2022_100038.jpg,data/raw/dataset_2_covid_face_mask/images/video_16_02_2022_100039.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_16_02_2022_100039.jpg,data/raw/dataset_2_covid_face_mask/images/video_16_02_2022_100040.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_17_02_2022_100477.jpg,data/raw/dataset_2_covid_face_mask/images/video_17_02_2022_100478.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100069.jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100070.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100168.jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100169.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100252.jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100253.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100553.jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100554.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100576.jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100577.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100651.jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100652.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100706.jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100707.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100825.jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100826.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100890.jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100891.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_20_02_2022_100497.jpg,data/raw/dataset_2_covid_face_mask/images/video_20_02_2022_100498.jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_10 (576).jpg,data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_10 (577).jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_11 (1116).jpg,data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_11 (1117).jpg,dataset_2,dataset_2,4,0
+data/raw/dataset_2_covid_face_mask/images/video_23_02_2022_2 (106).jpg,data/raw/dataset_2_covid_face_mask/images/video_23_02_2022_2 (107).jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1459).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1460).jpg,dataset_2,dataset_2,4,0
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1593).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1594).jpg,dataset_2,dataset_2,4,0
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1786).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1787).jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1882).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1883).jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1928).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1929).jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1961).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1962).jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (2033).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (2034).jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (2040).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (2041).jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (146).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (147).jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (893).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (894).jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (95).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (96).jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (2439).jpg,data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (2440).jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_1 (23).jpg,data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_1 (24).jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_1 (57).jpg,data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_1 (58).jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_2 (1).jpg,data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_2 (2).jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_2 (83).jpg,data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_2 (84).jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_2 (84).jpg,data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_2 (85).jpg,dataset_2,dataset_2,4,1
+data/raw/dataset_3_mafa/images/test_00000289.jpg,data/raw/dataset_3_mafa/images/test_00000292.jpg,dataset_3,dataset_3,4,0
+data/raw/dataset_3_mafa/images/test_00000299.jpg,data/raw/dataset_3_mafa/images/test_00000302.jpg,dataset_3,dataset_3,4,0
+data/raw/dataset_3_mafa/images/test_00000291.jpg,data/raw/dataset_3_mafa/images/test_00000305.jpg,dataset_3,dataset_3,4,0
+data/raw/dataset_3_mafa/images/test_00001054.jpg,data/raw/dataset_3_mafa/images/test_00002119.jpg,dataset_3,dataset_3,4,0
+data/raw/dataset_3_mafa/images/test_00000049.jpg,data/raw/dataset_3_mafa/images/test_00003444.jpg,dataset_3,dataset_3,4,1
+data/raw/dataset_3_mafa/images/test_00000867.jpg,data/raw/dataset_3_mafa/images/test_00003785.jpg,dataset_3,dataset_3,4,1
+data/raw/dataset_3_mafa/images/train_00001208.jpg,data/raw/dataset_3_mafa/images/train_00001209.jpg,dataset_3,dataset_3,4,1
+data/raw/dataset_3_mafa/images/train_00002367.jpg,data/raw/dataset_3_mafa/images/train_00002368.jpg,dataset_3,dataset_3,4,0
+data/raw/dataset_3_mafa/images/train_00002814.jpg,data/raw/dataset_3_mafa/images/train_00002815.jpg,dataset_3,dataset_3,4,1
+data/raw/dataset_3_mafa/images/train_00005513.jpg,data/raw/dataset_3_mafa/images/train_00005977.jpg,dataset_3,dataset_3,4,1
+data/raw/dataset_3_mafa/images/test_00003877.jpg,data/raw/dataset_3_mafa/images/train_00006023.jpg,dataset_3,dataset_3,4,0
+data/raw/dataset_3_mafa/images/train_00005899.jpg,data/raw/dataset_3_mafa/images/train_00006023.jpg,dataset_3,dataset_3,4,0
+data/raw/dataset_3_mafa/images/test_00001653.jpg,data/raw/dataset_3_mafa/images/train_00008476.jpg,dataset_3,dataset_3,4,1
+data/raw/dataset_3_mafa/images/train_00000570.jpg,data/raw/dataset_3_mafa/images/train_00008698.jpg,dataset_3,dataset_3,4,1
+data/raw/dataset_3_mafa/images/test_00001821.jpg,data/raw/dataset_3_mafa/images/train_00010015.jpg,dataset_3,dataset_3,4,1
+data/raw/dataset_3_mafa/images/train_00005317.jpg,data/raw/dataset_3_mafa/images/train_00010017.jpg,dataset_3,dataset_3,4,0
+data/raw/dataset_3_mafa/images/test_00003850.jpg,data/raw/dataset_3_mafa/images/train_00010873.jpg,dataset_3,dataset_3,4,1
+data/raw/dataset_3_mafa/images/test_00000682.jpg,data/raw/dataset_3_mafa/images/train_00011644.jpg,dataset_3,dataset_3,4,1
+data/raw/dataset_3_mafa/images/test_00001111.jpg,data/raw/dataset_3_mafa/images/train_00013672.jpg,dataset_3,dataset_3,4,0
+data/raw/dataset_3_mafa/images/test_00002193.jpg,data/raw/dataset_3_mafa/images/train_00013836.jpg,dataset_3,dataset_3,4,1
+data/raw/dataset_3_mafa/images/test_00004679.jpg,data/raw/dataset_3_mafa/images/train_00014260.jpg,dataset_3,dataset_3,4,1
+data/raw/dataset_3_mafa/images/train_00014117.jpg,data/raw/dataset_3_mafa/images/train_00014344.jpg,dataset_3,dataset_3,4,1
+data/raw/dataset_3_mafa/images/test_00003682.jpg,data/raw/dataset_3_mafa/images/train_00015330.jpg,dataset_3,dataset_3,4,1
+data/raw/dataset_3_mafa/images/train_00010178.jpg,data/raw/dataset_3_mafa/images/train_00015414.jpg,dataset_3,dataset_3,4,0
+data/raw/dataset_3_mafa/images/test_00003724.jpg,data/raw/dataset_3_mafa/images/train_00016280.jpg,dataset_3,dataset_3,4,0
+data/raw/dataset_1_andrewmvd/images/maksssksksss105.png,data/raw/dataset_3_mafa/images/train_00017444.jpg,dataset_1,dataset_3,4,1
+data/raw/dataset_3_mafa/images/train_00017642.jpg,data/raw/dataset_3_mafa/images/train_00018753.jpg,dataset_3,dataset_3,4,1
+data/raw/dataset_3_mafa/images/train_00018746.jpg,data/raw/dataset_3_mafa/images/train_00018863.jpg,dataset_3,dataset_3,4,0
+data/raw/dataset_3_mafa/images/test_00000048.jpg,data/raw/dataset_3_mafa/images/train_00019870.jpg,dataset_3,dataset_3,4,1
+data/raw/dataset_3_mafa/images/train_00013719.jpg,data/raw/dataset_3_mafa/images/train_00020689.jpg,dataset_3,dataset_3,4,1
+data/raw/dataset_3_mafa/images/train_00023256.jpg,data/raw/dataset_3_mafa/images/train_00023260.jpg,dataset_3,dataset_3,4,0
+data/raw/dataset_1_andrewmvd/images/maksssksksss118.png,data/raw/dataset_4_medical_mask/images/0947.jpg,dataset_1,dataset_4,4,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss429.png,data/raw/dataset_4_medical_mask/images/0948.jpg,dataset_1,dataset_4,4,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss623.png,data/raw/dataset_1_andrewmvd/images/maksssksksss795.png,dataset_1,dataset_1,6,1
+data/raw/dataset_1_andrewmvd/images/maksssksksss636.png,data/raw/dataset_1_andrewmvd/images/maksssksksss801.png,dataset_1,dataset_1,6,1
+data/raw/dataset_2_covid_face_mask/images/video_05_02_2022_1 (75).jpg,data/raw/dataset_2_covid_face_mask/images/video_05_02_2022_1 (76).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_06_02_2022_1 (1).jpg,data/raw/dataset_2_covid_face_mask/images/video_06_02_2022_1 (2).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_07_02_2022_1 (60).jpg,data/raw/dataset_2_covid_face_mask/images/video_07_02_2022_1 (61).jpg,dataset_2,dataset_2,6,0
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_1 (183).jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_1 (184).jpg,dataset_2,dataset_2,6,0
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_1 (193).jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_1 (194).jpg,dataset_2,dataset_2,6,0
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_1 (183).jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_1 (200).jpg,dataset_2,dataset_2,6,0
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_1 (62).jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_1 (63).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_300116.jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_300117.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_300361.jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_300362.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_300919.jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_300920.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_400420.jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_400421.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_400565.jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_400566.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_400702.jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_400703.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_400702.jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_400704.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_400720.jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_400721.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_500458.jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_500459.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_500517.jpg,data/raw/dataset_2_covid_face_mask/images/video_12_02_2022_500518.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_13_02_2022_1 (185).jpg,data/raw/dataset_2_covid_face_mask/images/video_13_02_2022_1 (186).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_13_02_2022_1 (66).jpg,data/raw/dataset_2_covid_face_mask/images/video_13_02_2022_1 (67).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_14_02_2022_100223.jpg,data/raw/dataset_2_covid_face_mask/images/video_14_02_2022_100224.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_14_02_2022_100224.jpg,data/raw/dataset_2_covid_face_mask/images/video_14_02_2022_100225.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_14_02_2022_200027.jpg,data/raw/dataset_2_covid_face_mask/images/video_14_02_2022_200028.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_14_02_2022_200028.jpg,data/raw/dataset_2_covid_face_mask/images/video_14_02_2022_200029.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_14_02_2022_200350.jpg,data/raw/dataset_2_covid_face_mask/images/video_14_02_2022_200351.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_16_01_2022_1 (2).jpg,data/raw/dataset_2_covid_face_mask/images/video_16_01_2022_1 (3).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_16_01_2022_1 (56).jpg,data/raw/dataset_2_covid_face_mask/images/video_16_01_2022_1 (57).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_16_02_2022_100038.jpg,data/raw/dataset_2_covid_face_mask/images/video_16_02_2022_100040.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_16_02_2022_100200.jpg,data/raw/dataset_2_covid_face_mask/images/video_16_02_2022_100201.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_17_02_2022_100095.jpg,data/raw/dataset_2_covid_face_mask/images/video_17_02_2022_100096.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_17_02_2022_100355.jpg,data/raw/dataset_2_covid_face_mask/images/video_17_02_2022_100356.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100112.jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100113.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100167.jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100168.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100215.jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100216.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100349.jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100350.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100607.jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100608.jpg,dataset_2,dataset_2,6,0
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100686.jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100687.jpg,dataset_2,dataset_2,6,0
+data/raw/dataset_2_covid_face_mask/images/video_05_02_2022_1 (17).jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_100706.jpg,dataset_2,dataset_2,6,0
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_2 (18).jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_2 (19).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_2 (30).jpg,data/raw/dataset_2_covid_face_mask/images/video_18_02_2022_2 (31).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_20_02_2022_100488.jpg,data/raw/dataset_2_covid_face_mask/images/video_20_02_2022_100489.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_20_03_2022_1 (1123).jpg,data/raw/dataset_2_covid_face_mask/images/video_20_03_2022_1 (1124).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_100 (125).jpg,data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_100 (126).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_100 (126).jpg,data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_100 (127).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_100 (131).jpg,data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_100 (132).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_100214.jpg,data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_100215.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_11 (500).jpg,data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_11 (501).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_12 (589).jpg,data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_12 (590).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_2 (13).jpg,data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_2 (14).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_2 (37).jpg,data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_2 (38).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_13_02_2022_1 (79).jpg,data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_3 (3).jpg,dataset_2,dataset_2,6,0
+data/raw/dataset_2_covid_face_mask/images/video_23_02_2022_100252.jpg,data/raw/dataset_2_covid_face_mask/images/video_23_02_2022_100253.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_23_02_2022_100266.jpg,data/raw/dataset_2_covid_face_mask/images/video_23_02_2022_100267.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_23_02_2022_101033.jpg,data/raw/dataset_2_covid_face_mask/images/video_23_02_2022_101034.jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_23_02_2022_2 (73).jpg,data/raw/dataset_2_covid_face_mask/images/video_23_02_2022_2 (74).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_23_02_2022_3 (261).jpg,data/raw/dataset_2_covid_face_mask/images/video_23_02_2022_3 (262).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_21_02_2022_10 (41).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1327).jpg,dataset_2,dataset_2,6,0
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1458).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1459).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1467).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1468).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1947).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (1948).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (2003).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (2004).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (2032).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (2033).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (2034).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (2035).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (2041).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (2042).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (2134).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (2135).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (2147).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (2148).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (2148).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (2149).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (443).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (444).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (633).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_1 (634).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (482).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (483).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (799).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (801).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (800).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (801).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (841).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (842).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (842).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (843).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (94).jpg,data/raw/dataset_2_covid_face_mask/images/video_25_02_2022_2 (95).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (2363).jpg,data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (2364).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (2695).jpg,data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (2696).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (2739).jpg,data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (2740).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (2800).jpg,data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (2801).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (2801).jpg,data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (2802).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (2884).jpg,data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (2885).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (3502).jpg,data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (3503).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (4154).jpg,data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (4155).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (4166).jpg,data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (4167).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (4167).jpg,data/raw/dataset_2_covid_face_mask/images/video_26_02_2022_1 (4168).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_27_02_2022_1 (1085).jpg,data/raw/dataset_2_covid_face_mask/images/video_27_02_2022_1 (1086).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_27_02_2022_1 (660).jpg,data/raw/dataset_2_covid_face_mask/images/video_27_02_2022_1 (661).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_27_02_2022_1 (888).jpg,data/raw/dataset_2_covid_face_mask/images/video_27_02_2022_1 (889).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_1 (112).jpg,data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_1 (113).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_1 (132).jpg,data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_1 (133).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_1 (48).jpg,data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_1 (49).jpg,dataset_2,dataset_2,6,0
+data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_1 (71).jpg,data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_1 (72).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_1 (75).jpg,data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_1 (76).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_2 (18).jpg,data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_2 (19).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_2 (20).jpg,data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_2 (21).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_2 (67).jpg,data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_2 (68).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_2 (95).jpg,data/raw/dataset_2_covid_face_mask/images/video_31_01_2022_2 (96).jpg,dataset_2,dataset_2,6,1
+data/raw/dataset_3_mafa/images/test_00000113.jpg,data/raw/dataset_3_mafa/images/test_00000114.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00000124.jpg,data/raw/dataset_3_mafa/images/test_00000125.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00000291.jpg,data/raw/dataset_3_mafa/images/test_00000303.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00000298.jpg,data/raw/dataset_3_mafa/images/test_00000304.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00000521.jpg,data/raw/dataset_3_mafa/images/test_00000847.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00003337.jpg,data/raw/dataset_3_mafa/images/test_00003423.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00002931.jpg,data/raw/dataset_3_mafa/images/test_00003533.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00001594.jpg,data/raw/dataset_3_mafa/images/test_00003819.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/test_00003088.jpg,data/raw/dataset_3_mafa/images/test_00003941.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00000278.jpg,data/raw/dataset_3_mafa/images/train_00000281.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00000412.jpg,data/raw/dataset_3_mafa/images/train_00000413.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00000565.jpg,data/raw/dataset_3_mafa/images/train_00000569.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00000771.jpg,data/raw/dataset_3_mafa/images/train_00000772.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00000795.jpg,data/raw/dataset_3_mafa/images/train_00000797.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/test_00002735.jpg,data/raw/dataset_3_mafa/images/train_00000797.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00003758.jpg,data/raw/dataset_3_mafa/images/train_00001602.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00001819.jpg,data/raw/dataset_3_mafa/images/train_00001820.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00001867.jpg,data/raw/dataset_3_mafa/images/train_00002623.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/test_00003941.jpg,data/raw/dataset_3_mafa/images/train_00005453.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00004628.jpg,data/raw/dataset_3_mafa/images/train_00005466.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00005234.jpg,data/raw/dataset_3_mafa/images/train_00005571.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00005317.jpg,data/raw/dataset_3_mafa/images/train_00005600.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00003877.jpg,data/raw/dataset_3_mafa/images/train_00005899.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00000760.jpg,data/raw/dataset_3_mafa/images/train_00007374.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00007424.jpg,data/raw/dataset_3_mafa/images/train_00007494.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00001897.jpg,data/raw/dataset_3_mafa/images/train_00007506.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00007451.jpg,data/raw/dataset_3_mafa/images/train_00007516.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00008099.jpg,data/raw/dataset_3_mafa/images/train_00008397.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00008021.jpg,data/raw/dataset_3_mafa/images/train_00009165.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/test_00003407.jpg,data/raw/dataset_3_mafa/images/train_00009317.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/test_00001417.jpg,data/raw/dataset_3_mafa/images/train_00009380.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00005881.jpg,data/raw/dataset_3_mafa/images/train_00009401.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_1_andrewmvd/images/maksssksksss208.png,data/raw/dataset_3_mafa/images/train_00009528.jpg,dataset_1,dataset_3,6,1
+data/raw/dataset_3_mafa/images/test_00004629.jpg,data/raw/dataset_3_mafa/images/train_00009558.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00000760.jpg,data/raw/dataset_3_mafa/images/train_00009648.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00005397.jpg,data/raw/dataset_3_mafa/images/train_00010017.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00005600.jpg,data/raw/dataset_3_mafa/images/train_00010017.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00004073.jpg,data/raw/dataset_3_mafa/images/train_00010137.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00001836.jpg,data/raw/dataset_3_mafa/images/train_00010178.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00005453.jpg,data/raw/dataset_3_mafa/images/train_00010195.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00001340.jpg,data/raw/dataset_3_mafa/images/train_00010203.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00001759.jpg,data/raw/dataset_3_mafa/images/train_00010414.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00010168.jpg,data/raw/dataset_3_mafa/images/train_00010465.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00006016.jpg,data/raw/dataset_3_mafa/images/train_00010913.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00003835.jpg,data/raw/dataset_3_mafa/images/train_00010923.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00009780.jpg,data/raw/dataset_3_mafa/images/train_00010955.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/test_00003456.jpg,data/raw/dataset_3_mafa/images/train_00011281.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00009243.jpg,data/raw/dataset_3_mafa/images/train_00012037.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00009940.jpg,data/raw/dataset_3_mafa/images/train_00012356.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00001088.jpg,data/raw/dataset_3_mafa/images/train_00012384.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/test_00001556.jpg,data/raw/dataset_3_mafa/images/train_00013230.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00003604.jpg,data/raw/dataset_3_mafa/images/train_00013530.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00008085.jpg,data/raw/dataset_3_mafa/images/train_00013710.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/test_00001952.jpg,data/raw/dataset_3_mafa/images/train_00013711.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00007030.jpg,data/raw/dataset_3_mafa/images/train_00013790.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00014124.jpg,data/raw/dataset_3_mafa/images/train_00014143.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00014143.jpg,data/raw/dataset_3_mafa/images/train_00014202.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00014124.jpg,data/raw/dataset_3_mafa/images/train_00014202.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00014700.jpg,data/raw/dataset_3_mafa/images/train_00014925.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00014925.jpg,data/raw/dataset_3_mafa/images/train_00015046.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00003337.jpg,data/raw/dataset_3_mafa/images/train_00015046.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00003337.jpg,data/raw/dataset_3_mafa/images/train_00015277.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00004054.jpg,data/raw/dataset_3_mafa/images/train_00015305.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00003058.jpg,data/raw/dataset_3_mafa/images/train_00015367.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00015336.jpg,data/raw/dataset_3_mafa/images/train_00015414.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00013233.jpg,data/raw/dataset_3_mafa/images/train_00016039.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/test_00004189.jpg,data/raw/dataset_3_mafa/images/train_00016079.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00010077.jpg,data/raw/dataset_3_mafa/images/train_00016617.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00012602.jpg,data/raw/dataset_3_mafa/images/train_00016739.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00015261.jpg,data/raw/dataset_3_mafa/images/train_00016757.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00012711.jpg,data/raw/dataset_3_mafa/images/train_00016766.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00000572.jpg,data/raw/dataset_3_mafa/images/train_00016994.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/test_00003879.jpg,data/raw/dataset_3_mafa/images/train_00017348.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00013530.jpg,data/raw/dataset_3_mafa/images/train_00017515.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00011453.jpg,data/raw/dataset_3_mafa/images/train_00017766.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00004303.jpg,data/raw/dataset_3_mafa/images/train_00017901.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00010388.jpg,data/raw/dataset_3_mafa/images/train_00018307.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00010120.jpg,data/raw/dataset_3_mafa/images/train_00018667.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00018688.jpg,data/raw/dataset_3_mafa/images/train_00018971.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00013179.jpg,data/raw/dataset_3_mafa/images/train_00019507.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00019203.jpg,data/raw/dataset_3_mafa/images/train_00019557.jpg,dataset_3,dataset_3,6,1
+data/raw/dataset_3_mafa/images/train_00010977.jpg,data/raw/dataset_3_mafa/images/train_00019676.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00005397.jpg,data/raw/dataset_3_mafa/images/train_00020403.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00010017.jpg,data/raw/dataset_3_mafa/images/train_00020403.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00012738.jpg,data/raw/dataset_3_mafa/images/train_00020545.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00020545.jpg,data/raw/dataset_3_mafa/images/train_00020629.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00015622.jpg,data/raw/dataset_3_mafa/images/train_00020629.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/train_00007389.jpg,data/raw/dataset_3_mafa/images/train_00021239.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00001301.jpg,data/raw/dataset_3_mafa/images/train_00021852.jpg,dataset_3,dataset_3,6,0
+data/raw/dataset_3_mafa/images/test_00002503.jpg,data/raw/dataset_4_medical_mask/images/0233.jpg,dataset_3,dataset_4,6,1
+data/raw/dataset_3_mafa/images/train_00007842.jpg,data/raw/dataset_4_medical_mask/images/6283.jpg,dataset_3,dataset_4,6,0
+data/raw/dataset_3_mafa/images/train_00007786.jpg,data/raw/dataset_4_medical_mask/images/6283.jpg,dataset_3,dataset_4,6,0

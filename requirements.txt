@@ -1,0 +1,10 @@
+numpy
+pandas
+pillow
+tqdm
+opencv-python
+imagehash
+scikit-learn
+faiss-cpu
+timm
+pyyaml

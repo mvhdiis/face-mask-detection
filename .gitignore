@@ -1,0 +1,23 @@
+# data and models are too big for GitHub
+/data/*
+!/data/README.md
+/models/
+*.zip
+
+# big generated files
+*.npy
+*.pt
+*.pth
+
+# hash files with one row per photo, easy to make again
+**/output/image_hashes.csv
+**/output/dinov2_images.csv
+
+# preview folders made for checking duplicates by eye
+**/output/*_duplicates/
+
+# python and editor files
+.venv/
+__pycache__/
+.idea/
+.ipynb_checkpoints/

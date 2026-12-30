@@ -1,0 +1,18 @@
+data_folder: level2_augmented
+
+# only the chosen model, fill in after level 1
+models:
+  - mobilenetv3_large_100
+seeds:
+  - 42
+  - 43
+  - 44
+
+# all settings below is the same as in level1.yaml
+image_size: 128
+batch_size: 64
+epochs: 15
+warmup_epochs: 2
+learning_rate: 0.0003
+weight_decay: 0.0001
+class_weights: [2.6993, 0.6890, 1.1499]
