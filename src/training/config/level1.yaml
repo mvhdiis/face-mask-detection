@@ -1,17 +1,27 @@
-# folder name in data/splits/
+# Level 1: real face crops only.
+# Val and test sets are the same in all levels.
+
 data_folder: level1_baseline
 
-# models and seeds to train
-# stage 1: three models, seed 42
-# stage 2: only the chosen model, seeds 42, 43, 44
+# stage 1: three models, seeds 42, 43, 44
+
+#models:
+#  - resnet50
+#  - tf_efficientnetv2_b0
+#  - mobilenetv3_large_100
+#seeds:
+#  - 42
+#  - 43
+#  - 44
+
+# stage 2: only the chosen model(resnet50), seeds 42, 43, 44
 models:
   - resnet50
-  - tf_efficientnetv2_b0
-  - mobilenetv3_large_100
 seeds:
   - 42
   - 43
   - 44
+
 
 image_size: 128
 batch_size: 64
@@ -24,5 +34,5 @@ weight_decay: 0.0001
 
 # loss weights in the order: incorrect_mask, with_mask, without_mask
 # they are sqrt(total / (3 * count)) from the level 1 train counts
-# keep the same numbers in level 2 and level 3
+# There are same numbers in level 2 and level 3
 class_weights: [2.6993, 0.6890, 1.1499]

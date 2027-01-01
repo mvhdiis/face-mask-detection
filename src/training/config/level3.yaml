@@ -1,18 +1,22 @@
+# Level 3: Level 2 train set + fake-mask images.
+# Val and test sets are the same in all levels.
+
 data_folder: level3_fake_masks
 
-# only the chosen model, fill in after level 1
+# chosen model after the level 1
 models:
-  - mobilenetv3_large_100
+  - resnet50
 seeds:
   - 42
   - 43
   - 44
 
-# all settings below is the same as in level1.yaml
+# settings below are the same as in level1.yaml
 image_size: 128
 batch_size: 64
 epochs: 15
 warmup_epochs: 2
 learning_rate: 0.0003
 weight_decay: 0.0001
+# loss weights: incorrect_mask, with_mask, without_mask
 class_weights: [2.6993, 0.6890, 1.1499]
